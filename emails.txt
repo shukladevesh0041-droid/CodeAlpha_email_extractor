@@ -1,0 +1,12 @@
+
+Hello, welcome to our company.
+
+For general enquiries, contact us at alex@example.com.
+
+For technical support, email support@company.org.
+
+You can also reach our team at team@project.net.
+
+For business enquiries, contact business@gmail.com.
+
+Thank you for contacting us.

@@ -1,0 +1,4 @@
+alex@example.com
+support@company.org
+team@project.net
+business@gmail.com
